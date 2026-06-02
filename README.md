@@ -77,16 +77,29 @@ Dataset:
 
 ---
 
-## Model Evaluation Metrics
+## Model Performance Summary
 
-The models were evaluated using:
+| Metric                    | Value                        |
+| ------------------------- | ---------------------------- |
+| Model Architecture        | ResNet18 (Transfer Learning) |
+| Dataset                   | CIFAR-10                     |
+| Training Samples          | 10,000                       |
+| Testing Samples           | 2,000                        |
+| Final Training Accuracy   | 61.75%                       |
+| Final Validation Accuracy | 59.50%                       |
+| Precision (Weighted Avg)  | 0.60                         |
+| Recall (Weighted Avg)     | 0.59                         |
+| F1-Score (Weighted Avg)   | 0.59                         |
+| Best Performing Class     | Frog (77.31%)                |
 
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
-- Classification Report
+### Key Observations
+
+* Transfer Learning using ResNet18 outperformed the custom CNN model.
+* The model achieved a validation accuracy of 59.50% on the CIFAR-10 dataset.
+* Frog, Horse, and Car classes showed the highest classification performance.
+* The model performs well on CIFAR-like images but may show lower confidence on real-world images due to dataset distribution differences.
+* Data augmentation techniques improved generalization and reduced overfitting.
+
 
 ---
 
