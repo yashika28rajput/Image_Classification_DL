@@ -33,7 +33,7 @@ Dataset:
 
 ---
 
-## Technologies Used
+## Technologies used in this Project 
 
 - Python
 - PyTorch
